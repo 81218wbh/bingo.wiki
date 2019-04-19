@@ -1,1 +1,1 @@
-Welcome to the bingo wiki!11233
+Welcome to the bingo wiki!
